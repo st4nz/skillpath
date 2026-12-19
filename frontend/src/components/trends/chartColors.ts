@@ -5,4 +5,4 @@ export const ICON_BG = {
   rose: { bg: '#FFF1F2', fg: '#E11D48' },
 };
 
-export const CHART_COLORS = ['#0a1628', '#ff6b35', '#1a2d4a', '#22c55e'];
+export const CHART_COLORS = ['#18181b', '#dc2626', '#27272a', '#22c55e'];

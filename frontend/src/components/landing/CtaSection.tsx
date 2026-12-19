@@ -18,7 +18,7 @@ const CtaSection = ({ openAuthModal }: Props) => (
       >
         <div style={{ maxWidth: '560px', margin: '0 auto' }}>
           <motion.div variants={fadeUp} style={{ marginBottom: '16px' }}>
-            <span className="mc-status" style={{ background: 'rgba(255,107,53,0.15)', color: 'var(--color-secondary)', border: '1px solid rgba(255,107,53,0.3)' }}>
+            <span className="mc-status" style={{ background: 'rgba(220, 38, 38,0.15)', color: 'var(--color-secondary)', border: '1px solid rgba(220, 38, 38,0.3)' }}>
               Ready for Launch
             </span>
           </motion.div>

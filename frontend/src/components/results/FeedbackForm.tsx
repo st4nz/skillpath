@@ -15,7 +15,7 @@ const FeedbackForm = ({ feedbackSent, loading, rating, hoverRating, onRate, onHo
     <div style={{
       borderRadius: 'var(--radius-xl)',
       padding: '40px 24px',
-      background: 'linear-gradient(135deg, #0a1628 0%, #1a2d4a 100%)',
+      background: 'linear-gradient(135deg, #18181b 0%, #27272a 100%)',
       color: 'white',
       textAlign: 'center',
     }}>

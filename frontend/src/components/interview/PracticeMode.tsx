@@ -53,7 +53,7 @@ function PracticeMode({ roles, selectedRole, setSelectedRole, autoDetected, ques
             flex: 1, minWidth: '200px',
             padding: '10px 14px', borderRadius: '10px',
             border: `1px solid ${autoDetected ? 'var(--color-secondary)' : 'var(--color-border)'}`,
-            background: autoDetected ? 'rgba(255, 107, 53, 0.04)' : 'var(--color-bg)',
+            background: autoDetected ? 'rgba(220, 38, 38, 0.04)' : 'var(--color-bg)',
             color: 'var(--color-text)', fontSize: '14px',
             fontWeight: 500, cursor: 'pointer', outline: 'none',
             transition: 'border-color 200ms',
@@ -64,7 +64,7 @@ function PracticeMode({ roles, selectedRole, setSelectedRole, autoDetected, ques
         {autoDetected && (
           <span style={{
             fontSize: '11px', fontWeight: 600, color: 'var(--color-secondary)',
-            background: 'rgba(255, 107, 53, 0.08)', padding: '4px 10px',
+            background: 'rgba(220, 38, 38, 0.08)', padding: '4px 10px',
             borderRadius: '6px', whiteSpace: 'nowrap',
           }}>
             Auto-detected
@@ -121,7 +121,7 @@ function PracticeMode({ roles, selectedRole, setSelectedRole, autoDetected, ques
                 border: `1px solid ${expanded[q.id] ? 'var(--color-secondary)' : 'var(--color-border)'}`,
                 borderRadius: '14px', overflow: 'hidden',
                 transition: 'border-color 200ms, box-shadow 200ms',
-                boxShadow: expanded[q.id] ? '0 4px 20px rgba(255, 107, 53, 0.08)' : 'none',
+                boxShadow: expanded[q.id] ? '0 4px 20px rgba(220, 38, 38, 0.08)' : 'none',
               }}
             >
               <button
@@ -146,7 +146,7 @@ function PracticeMode({ roles, selectedRole, setSelectedRole, autoDetected, ques
                 <span style={{
                   flexShrink: 0, width: '28px', height: '28px', borderRadius: '8px',
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  background: expanded[q.id] ? 'rgba(255, 107, 53, 0.1)' : 'var(--color-bg)',
+                  background: expanded[q.id] ? 'rgba(220, 38, 38, 0.1)' : 'var(--color-bg)',
                   color: expanded[q.id] ? 'var(--color-secondary)' : 'var(--color-text-light)',
                   transition: 'all 200ms', marginTop: '4px',
                 }}>
@@ -165,7 +165,7 @@ function PracticeMode({ roles, selectedRole, setSelectedRole, autoDetected, ques
                   >
                     <div style={{ padding: '0 20px 20px', paddingLeft: 'calc(20px + 32px + 14px)' }}>
                       <div style={{ borderTop: '1px solid var(--color-border)', paddingTop: '16px' }}>
-                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '5px', padding: '4px 10px', borderRadius: '6px', background: 'rgba(255, 107, 53, 0.08)', marginBottom: '12px' }}>
+                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '5px', padding: '4px 10px', borderRadius: '6px', background: 'rgba(220, 38, 38, 0.08)', marginBottom: '12px' }}>
                           <Sparkles size={11} style={{ color: 'var(--color-secondary)' }} />
                           <span style={{ fontWeight: 700, fontSize: '10px', color: 'var(--color-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Model Answer</span>
                         </div>

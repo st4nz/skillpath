@@ -130,7 +130,7 @@ export const PrimaryButton = ({ children, onClick, type = 'button', disabled = f
       color: disabled ? 'var(--color-text-muted)' : 'white',
       fontWeight: 'var(--font-semibold)', fontSize: '13px',
       border: 'none', cursor: disabled ? 'not-allowed' : 'pointer',
-      boxShadow: disabled ? 'none' : '0 2px 8px rgba(255, 107, 53, 0.2)',
+      boxShadow: disabled ? 'none' : '0 2px 8px rgba(220, 38, 38, 0.2)',
       transition: 'opacity 150ms ease',
     }}
   >

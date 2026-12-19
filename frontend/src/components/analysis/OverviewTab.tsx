@@ -54,7 +54,7 @@ const OverviewTab = ({ analysis, resumeInfo, targetRole, predictedField, matchSc
     nextSteps.push({
       icon: Target,
       color: 'var(--color-secondary)',
-      bg: '#FFF7ED',
+      bg: '#fef2f2',
       title: `Learn ${missingSkills[0]}`,
       description: `${missingSkills[0]} is a core skill for ${targetRole || 'your target role'}. Add it to significantly boost your match score.`,
       priority: 'high',
@@ -266,7 +266,7 @@ const OverviewTab = ({ analysis, resumeInfo, targetRole, predictedField, matchSc
       {nextSteps.length > 0 && (
         <div className="card analysis-next-steps-card">
           <div className="analysis-card-head">
-            <div className="analysis-card-icon" style={{ background: '#FFF7ED', color: 'var(--color-secondary)' }}>
+            <div className="analysis-card-icon" style={{ background: '#fef2f2', color: 'var(--color-secondary)' }}>
               <Lightbulb size={18} />
             </div>
             <h3>Recommended next steps</h3>

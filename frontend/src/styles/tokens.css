@@ -1,49 +1,49 @@
 :root {
-  /* Launchpad Academy Design Tokens */
+  /* Slate & Crimson Design Tokens */
 
   /* Colors */
-  --color-bg: #f8f6f3;
+  --color-bg: #fafafa;
   --color-surface: #FFFFFF;
-  --color-primary: #0a1628;
-  --color-primary-light: #1a2d4a;
-  --color-primary-dark: #050b14;
-  --color-secondary: #ff6b35;
-  --color-secondary-light: #ff8a5c;
-  --color-secondary-dark: #e55a2b;
-  --color-text: #0a1628;
-  --color-text-muted: #5a6577;
-  --color-text-light: #8b95a5;
+  --color-primary: #18181b;
+  --color-primary-light: #27272a;
+  --color-primary-dark: #09090b;
+  --color-secondary: #dc2626;
+  --color-secondary-light: #ef4444;
+  --color-secondary-dark: #b91c1c;
+  --color-text: #18181b;
+  --color-text-muted: #52525b;
+  --color-text-light: #71717a;
   --color-success: #22c55e;
   --color-success-light: #dcfce7;
   --color-warning: #F59E0B;
   --color-warning-light: #FEF3C7;
   --color-error: #EF4444;
   --color-error-light: #FEE2E2;
-  --color-border: #e5e2dc;
-  --color-border-light: #f0ede8;
+  --color-border: #e4e4e7;
+  --color-border-light: #f4f4f5;
 
-  /* Navy scale (replaces indigo) */
-  --navy-50: #f0f4f8;
-  --navy-100: #d9e2ec;
-  --navy-200: #bcccdc;
-  --navy-300: #9fb3c8;
-  --navy-400: #829ab1;
-  --navy-500: #627d98;
-  --navy-600: #486581;
-  --navy-700: #334e68;
-  --navy-800: #243b53;
-  --navy-900: #102a43;
-  --navy-950: #0a1628;
+  /* Zinc/Slate scale (formerly plum/forest/navy/indigo) */
+  --navy-50: #fafafa;
+  --navy-100: #f4f4f5;
+  --navy-200: #e4e4e7;
+  --navy-300: #d4d4d8;
+  --navy-400: #a1a1aa;
+  --navy-500: #71717a;
+  --navy-600: #52525b;
+  --navy-700: #3f3f46;
+  --navy-800: #27272a;
+  --navy-900: #1f1f23;
+  --navy-950: #18181b;
 
-  /* Orange scale (replaces violet) */
-  --orange-50: #fff7ed;
-  --orange-100: #ffedd5;
-  --orange-200: #fed7aa;
-  --orange-300: #fdba74;
-  --orange-400: #fb923c;
-  --orange-500: #ff6b35;
-  --orange-600: #ea580c;
-  --orange-700: #c2410c;
+  /* Crimson scale (formerly rose/teal/orange/violet) */
+  --orange-50: #fef2f2;
+  --orange-100: #fee2e2;
+  --orange-200: #fecaca;
+  --orange-300: #fca5a5;
+  --orange-400: #ef4444;
+  --orange-500: #dc2626;
+  --orange-600: #b91c1c;
+  --orange-700: #991b1b;
 
   /* Green scale */
   --green-50: #f0fdf4;
@@ -165,11 +165,11 @@
   --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08);
   --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
 
-  /* Colored shadows (Launchpad signature) */
-  --shadow-card: 0 4px 20px -2px rgba(10, 22, 40, 0.08);
-  --shadow-card-hover: 0 10px 25px -5px rgba(10, 22, 40, 0.12), 0 8px 10px -6px rgba(255, 107, 53, 0.1);
-  --shadow-button: 0 4px 14px 0 rgba(255, 107, 53, 0.3);
-  --shadow-glow: 0 0 20px rgba(255, 107, 53, 0.5);
+  /* Colored shadows (Slate & Crimson) */
+  --shadow-card: 0 4px 20px -2px rgba(24, 24, 27, 0.08);
+  --shadow-card-hover: 0 10px 25px -5px rgba(24, 24, 27, 0.12), 0 8px 10px -6px rgba(220, 38, 38, 0.12);
+  --shadow-button: 0 4px 14px 0 rgba(220, 38, 38, 0.3);
+  --shadow-glow: 0 0 20px rgba(220, 38, 38, 0.4);
 
   /* Transitions */
   --transition-fast: 150ms ease-out;

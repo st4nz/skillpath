@@ -189,6 +189,7 @@ from api.seed_data import (
     load_difficulty_cache, load_clusters_cache, load_videos_cache,
     load_role_configs_cache,
 )
+from api.rag import seed_rag_documents
 for _step in (
     seed_skills_taxonomy, load_skills_cache,
     seed_market_data, load_market_cache,
@@ -200,7 +201,7 @@ for _step in (
     seed_skill_clusters, load_clusters_cache,
     seed_video_resources, load_videos_cache,
     seed_role_configs, load_role_configs_cache,
-    seed_courses,
+    seed_courses, seed_rag_documents,
 ):
     try:
         _step()

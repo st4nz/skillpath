@@ -13,13 +13,13 @@ const Hero = ({ openAuthModal }: Props) => (
     <div style={{
       position: 'absolute', top: '-200px', right: '-150px',
       width: '500px', height: '500px', borderRadius: '50%',
-      background: 'radial-gradient(circle, rgba(255, 107, 53, 0.12), transparent 70%)',
+      background: 'radial-gradient(circle, rgba(220, 38, 38, 0.12), transparent 70%)',
       filter: 'blur(40px)', pointerEvents: 'none',
     }} />
     <div style={{
       position: 'absolute', bottom: '-200px', left: '-150px',
       width: '500px', height: '500px', borderRadius: '50%',
-      background: 'radial-gradient(circle, rgba(10, 22, 40, 0.08), transparent 70%)',
+      background: 'radial-gradient(circle, rgba(24, 24, 27, 0.08), transparent 70%)',
       filter: 'blur(40px)', pointerEvents: 'none',
     }} />
 
@@ -188,9 +188,9 @@ const Hero = ({ openAuthModal }: Props) => (
                 background: 'var(--navy-950)', borderRadius: 'var(--radius-lg)', padding: '14px 16px',
                 display: 'flex', alignItems: 'flex-start', gap: '10px',
               }}>
-                <Rocket size={16} color="var(--color-secondary)" style={{ marginTop: '2px', flexShrink: 0 }} />
+                <Rocket size={16} color="var(--color-secondary-light)" style={{ marginTop: '2px', flexShrink: 0 }} />
                 <div>
-                  <div style={{ fontSize: '11px', fontWeight: 700, color: 'var(--color-secondary)', marginBottom: '2px' }}>
+                  <div style={{ fontSize: '11px', fontWeight: 700, color: 'var(--color-secondary-light)', marginBottom: '2px' }}>
                     Next Launch
                   </div>
                   <div style={{ fontSize: '12px', color: 'rgba(255,255,255,0.8)', lineHeight: 1.5 }}>
@@ -206,7 +206,7 @@ const Hero = ({ openAuthModal }: Props) => (
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.8 }}
             className="mc-float"
-            style={{ right: '-20px', top: '35%', transform: 'rotate(3deg)' }}
+            style={{ right: '-20px', bottom: '-24px', transform: 'rotate(2deg)' }}
           >
             <div style={{
               width: '40px', height: '40px', borderRadius: '10px',

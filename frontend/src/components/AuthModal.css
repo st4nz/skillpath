@@ -2,7 +2,7 @@
 .auth-modal-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(10, 22, 40, 0.6);
+  background: rgba(24, 24, 27, 0.6);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   display: flex;
@@ -26,7 +26,7 @@
   max-height: 90vh;
   overflow-y: auto;
   position: relative;
-  box-shadow: 0 25px 80px rgba(10, 22, 40, 0.25), 0 0 0 1px rgba(10, 22, 40, 0.05);
+  box-shadow: 0 25px 80px rgba(24, 24, 27, 0.25), 0 0 0 1px rgba(24, 24, 27, 0.05);
   animation: auth-modal-slide-up 300ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -169,7 +169,7 @@
 .auth-modal-submit:hover:not(:disabled) {
   background: var(--color-secondary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.3);
+  box-shadow: 0 8px 24px rgba(220, 38, 38, 0.3);
 }
 
 .auth-modal-submit:active:not(:disabled) {
@@ -295,7 +295,7 @@
 
 .auth-modal .auth-input:focus {
   border-color: var(--color-secondary);
-  box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.1);
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.1);
 }
 
 .auth-modal .auth-input.has-icon {
@@ -405,7 +405,7 @@
 
 .auth-otp-input:focus {
   border-color: var(--color-secondary);
-  box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.1);
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.1);
 }
 
 .auth-otp-input:disabled {
@@ -490,7 +490,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(255, 107, 53, 0.12);
+  background: rgba(220, 38, 38, 0.12);
   color: var(--color-secondary);
 }
 

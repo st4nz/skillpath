@@ -21,8 +21,8 @@ const DemandChart = ({ growthData, growthRate }: Props) => (
         <AreaChart data={growthData} margin={{ top: 5, right: 10, bottom: 5, left: -10 }}>
           <defs>
             <linearGradient id="trendDemandGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#0a1628" stopOpacity={0.25} />
-              <stop offset="100%" stopColor="#0a1628" stopOpacity={0.02} />
+              <stop offset="0%" stopColor="#18181b" stopOpacity={0.25} />
+              <stop offset="100%" stopColor="#18181b" stopOpacity={0.02} />
             </linearGradient>
           </defs>
           <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" vertical={false} />
@@ -43,11 +43,11 @@ const DemandChart = ({ growthData, growthRate }: Props) => (
           <Area
             type="monotone"
             dataKey="demand"
-            stroke="#0a1628"
+            stroke="#18181b"
             fillOpacity={1}
             fill="url(#trendDemandGrad)"
             strokeWidth={2.5}
-            activeDot={{ r: 5, fill: '#ff6b35', stroke: 'white', strokeWidth: 2 }}
+            activeDot={{ r: 5, fill: '#dc2626', stroke: 'white', strokeWidth: 2 }}
           />
         </AreaChart>
       </ResponsiveContainer>

@@ -32,7 +32,7 @@ const Header = ({ user, profile, avatarLetter, savedProfile, savedPrefs, profile
           background: 'var(--color-primary)',
           color: 'white', fontSize: '28px', fontWeight: 'var(--font-extrabold)',
           display: 'flex', alignItems: 'center', justifyContent: 'center',
-          boxShadow: '0 6px 20px rgba(255, 107, 53, 0.3)',
+          boxShadow: '0 6px 20px rgba(220, 38, 38, 0.3)',
           flexShrink: 0,
         }}>
           {avatarLetter}

@@ -20,7 +20,7 @@ const SidebarLink = ({ link, collapsed, active }: Props) => (
       fontSize: '13px', fontWeight: active ? '600' : '500',
       textDecoration: 'none',
       color: active ? 'var(--color-secondary)' : 'var(--color-text-muted)',
-      background: active ? 'rgba(255, 107, 53, 0.1)' : 'transparent',
+      background: active ? 'rgba(220, 38, 38, 0.1)' : 'transparent',
       marginBottom: '2px',
       transition: 'background 100ms ease, color 100ms ease',
     }}

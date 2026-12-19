@@ -46,7 +46,7 @@ const RegionChart = ({ regionData }: Props) => (
           />
           <Bar dataKey="salary" radius={[0, 4, 4, 0]} barSize={18}>
             {regionData.map((entry, index) => (
-              <Cell key={index} fill={index === 0 ? '#ff6b35' : '#0a1628'} />
+              <Cell key={index} fill={index === 0 ? '#dc2626' : '#18181b'} />
             ))}
           </Bar>
         </BarChart>

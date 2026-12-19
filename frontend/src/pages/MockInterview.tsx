@@ -69,8 +69,8 @@ export default function MockInterview() {
             <div style={{
               display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '4px 12px',
               borderRadius: 'var(--radius-full)', fontSize: 'var(--text-xs)', fontWeight: 'var(--font-semibold)',
-              color: 'var(--color-secondary)', background: 'rgba(255, 107, 53, 0.08)',
-              border: '1px solid rgba(255, 107, 53, 0.15)', marginBottom: '20px',
+              color: 'var(--color-secondary)', background: 'rgba(220, 38, 38, 0.08)',
+              border: '1px solid rgba(220, 38, 38, 0.15)', marginBottom: '20px',
             }}>
               <BookOpen size={12} /> Interview Prep
             </div>

@@ -360,7 +360,7 @@ const CoverLetter = () => {
             cursor: loading || !resumeData ? 'not-allowed' : 'pointer',
             opacity: loading || !resumeData ? 0.6 : 1,
             display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
-            boxShadow: '0 4px 14px 0 rgba(255, 107, 53, 0.3)',
+            boxShadow: '0 4px 14px 0 rgba(220, 38, 38, 0.3)',
           }}
         >
           {loading ? (

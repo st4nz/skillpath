@@ -12,8 +12,8 @@ export const LANDING_STYLES = `        .landing-root {
           inset: 0;
           pointer-events: none;
           background-image:
-            linear-gradient(rgba(10, 22, 40, 0.04) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(10, 22, 40, 0.04) 1px, transparent 1px);
+            linear-gradient(rgba(24, 24, 27, 0.04) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(24, 24, 27, 0.04) 1px, transparent 1px);
           background-size: 40px 40px;
           mask-image: radial-gradient(ellipse 60% 50% at 50% 30%, black 0%, transparent 80%);
           -webkit-mask-image: radial-gradient(ellipse 60% 50% at 50% 30%, black 0%, transparent 80%);
@@ -113,7 +113,7 @@ export const LANDING_STYLES = `        .landing-root {
         }
 
         .mc-gradient {
-          background: linear-gradient(135deg, var(--color-secondary) 0%, #ff8a5c 100%);
+          background: linear-gradient(135deg, var(--color-secondary-dark) 0%, var(--color-secondary-light) 100%);
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
           background-clip: text;
@@ -191,7 +191,8 @@ export const LANDING_STYLES = `        .landing-root {
         }
         .mc-btn:hover {
           transform: translateY(-2px) scale(1.02);
-          box-shadow: 0 8px 24px rgba(255, 107, 53, 0.4);
+          background: var(--color-secondary-dark);
+          box-shadow: 0 8px 24px rgba(220, 38, 38, 0.35);
           color: white;
         }
         .mc-btn-secondary {
@@ -323,7 +324,7 @@ export const LANDING_STYLES = `        .landing-root {
           content: '';
           position: absolute; inset: 0;
           background:
-            radial-gradient(600px circle at 20% 30%, rgba(255, 107, 53, 0.15), transparent 50%),
+            radial-gradient(600px circle at 20% 30%, rgba(220, 38, 38, 0.15), transparent 50%),
             radial-gradient(400px circle at 80% 70%, rgba(34, 197, 94, 0.1), transparent 50%);
           pointer-events: none;
         }

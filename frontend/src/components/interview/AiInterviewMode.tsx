@@ -131,15 +131,15 @@ function AIInterviewMode({ selectedRole }: Props) {
           width: '72px', height: '72px', borderRadius: '18px', margin: '0 auto 22px',
           background: 'linear-gradient(135deg, var(--color-primary), var(--color-primary-light))',
           display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-          boxShadow: '0 8px 24px rgba(10,22,40,0.2)',
+          boxShadow: '0 8px 24px rgba(24, 24, 27,0.2)',
         }}>
           <MessageSquare size={30} style={{ color: 'white' }} />
         </div>
         <div style={{
           display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '4px 12px',
           borderRadius: 'var(--radius-full)', fontSize: 'var(--text-xs)', fontWeight: 'var(--font-semibold)',
-          color: 'var(--color-secondary)', background: 'rgba(255, 107, 53, 0.08)',
-          border: '1px solid rgba(255, 107, 53, 0.15)', marginBottom: '16px',
+          color: 'var(--color-secondary)', background: 'rgba(220, 38, 38, 0.08)',
+          border: '1px solid rgba(220, 38, 38, 0.15)', marginBottom: '16px',
         }}>
           <Sparkles size={12} /> Interactive LLM Interviewer
         </div>

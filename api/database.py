@@ -30,7 +30,7 @@ ALLOWED_TABLES = {
     "learning_resources", "skill_difficulty", "skill_clusters",
     "video_resources", "role_configs", "market_trends_cache",
     "job_role_skills", "audit_logs", "user_roadmap_progress",
-    "roadmap_templates", "otp_codes",
+    "roadmap_templates", "otp_codes", "rag_documents",
 }
 
 _pool = None
@@ -241,6 +241,31 @@ def init_db():
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             )
         """)
+
+        # RAG index over courses/roles. Savepoint-guarded: databases without
+        # the pgvector extension keep working on the keyword fallback path.
+        try:
+            cursor.execute("SAVEPOINT rag_setup")
+            cursor.execute("CREATE EXTENSION IF NOT EXISTS vector")
+            cursor.execute("""
+                CREATE TABLE IF NOT EXISTS rag_documents (
+                    id BIGSERIAL PRIMARY KEY,
+                    source_type VARCHAR(20) NOT NULL,
+                    source_id VARCHAR(200) NOT NULL,
+                    title VARCHAR(300) NOT NULL DEFAULT '',
+                    content TEXT NOT NULL DEFAULT '',
+                    content_hash VARCHAR(64) NOT NULL DEFAULT '',
+                    embedding VECTOR(768),
+                    metadata JSONB NOT NULL DEFAULT '{}'::jsonb,
+                    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                    UNIQUE (source_type, source_id)
+                )
+            """)
+            cursor.execute("RELEASE SAVEPOINT rag_setup")
+        except Exception as rag_err:
+            cursor.execute("ROLLBACK TO SAVEPOINT rag_setup")
+            logger.warning(f"pgvector unavailable, RAG disabled: {rag_err}")
 
         cursor.execute("""
             CREATE TABLE IF NOT EXISTS otp_codes (

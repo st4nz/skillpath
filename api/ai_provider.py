@@ -59,6 +59,20 @@ class GeminiProvider:
             return {}
         return data if isinstance(data, dict) else {}
 
+    def embed(self, texts: list, task_type: str = "retrieval_document") -> list:
+        if not self.available():
+            return []
+        model = os.getenv("GEMINI_EMBED_MODEL", "text-embedding-004").strip()
+        vectors = []
+        for text in texts:
+            result = self._genai.embed_content(
+                model=f"models/{model}", content=text, task_type=task_type)
+            vec = result.get("embedding") if isinstance(result, dict) else getattr(result, "embedding", None)
+            if not vec:
+                return []
+            vectors.append(list(vec))
+        return vectors
+
     def chat(self, messages: list, temperature: float = 0.7, json_mode: bool = False) -> str:
         if not self.available():
             return ""
@@ -156,6 +170,24 @@ class OpenAICompatibleProvider:
             logger.error(f"OpenAI-compatible chat failed: {e}")
             return ""
 
+    def embed(self, texts: list, task_type: str = "retrieval_document") -> list:
+        if not self.available():
+            return []
+        model = os.getenv("OPENAI_EMBED_MODEL", "text-embedding-3-small").strip()
+        try:
+            resp = self.client.post(
+                f"{self.base_url}/embeddings",
+                headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"},
+                # dimensions=768 keeps OpenAI vectors in the same space size
+                # as the pgvector(768) schema shared with Gemini.
+                json={"model": model, "input": texts, "dimensions": 768},
+            )
+            resp.raise_for_status()
+            return [list(d["embedding"]) for d in sorted(resp.json()["data"], key=lambda d: d["index"])]
+        except Exception as e:
+            logger.error(f"OpenAI-compatible embedding failed: {e}")
+            return []
+
 
 _PROVIDERS = None
 
@@ -215,6 +247,21 @@ def chat(messages: list, temperature: float = 0.7, json_mode: bool = False,
             logger.warning(f"Provider '{provider.name}' chat failed: {e}")
     logger.error("All AI providers failed for chat request.")
     return ""
+
+
+def embed_texts(texts: list, task_type: str = "retrieval_document", _providers=None) -> list:
+    """Embed texts with the first available provider; [] when none configured."""
+    providers = _providers if _providers is not None else _build_providers()
+    for provider in providers:
+        if not provider.available() or not hasattr(provider, "embed"):
+            continue
+        try:
+            vectors = provider.embed(texts, task_type=task_type)
+            if vectors:
+                return vectors
+        except Exception as e:
+            logger.warning(f"Provider '{provider.name}' embedding failed: {e}")
+    return []
 
 
 def active_providers() -> list:

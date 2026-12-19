@@ -40,7 +40,7 @@ const SalaryChart = ({ skillsData, topSkill }: Props) => (
           />
           <Bar dataKey="salary" radius={[4, 4, 0, 0]} barSize={28}>
             {skillsData.map((entry, index) => (
-              <Cell key={index} fill={index === 0 ? '#ff6b35' : '#0a1628'} />
+              <Cell key={index} fill={index === 0 ? '#dc2626' : '#18181b'} />
             ))}
           </Bar>
         </BarChart>

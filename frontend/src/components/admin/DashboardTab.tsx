@@ -159,7 +159,7 @@ const DashboardTab = ({ resumes, registeredUsers, feedback, courses, analytics, 
             <PieChart>
               <Pie data={roleDistribution} dataKey="count" nameKey="target_role" cx="50%" cy="50%" outerRadius={80} label={({ target_role, percent }: { target_role?: string; percent?: number }) => `${target_role?.slice(0, 15) || ''} ${((percent ?? 0) * 100).toFixed(0)}%`} labelLine={false} style={{ fontSize: '11px' }}>
                 {roleDistribution.map((_, index) => (
-                  <Cell key={index} fill={['#ff6b35', '#0a1628', '#22c55e', '#eab308', '#3b82f6', '#8b5cf6', '#ec4899', '#14b8a6'][index % 8]} />
+                  <Cell key={index} fill={['#dc2626', '#18181b', '#22c55e', '#eab308', '#3b82f6', '#8b5cf6', '#f97316', '#14b8a6'][index % 8]} />
                 ))}
               </Pie>
               <Tooltip />

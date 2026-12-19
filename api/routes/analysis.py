@@ -263,6 +263,17 @@ async def analyze_resume(
             if field_courses:
                 recommended_courses = [{"name": row['course_name'], "url": row['course_url']} for row in field_courses]
 
+            # RAG: semantic course hits over the catalog when embeddings are
+            # indexed; empty result keeps the field/keyword courses above.
+            try:
+                from api.rag import retrieve_courses
+                rag_query = " ".join([mapping_field] + list(missing_skills or []) + recommended_skills)
+                rag_courses = retrieve_courses(rag_query, cursor=cursor)
+                if rag_courses:
+                    recommended_courses = [{"name": h["name"], "url": h["url"]} for h in rag_courses]
+            except Exception as rag_err:
+                logger.warning(f"RAG course retrieval skipped: {rag_err}")
+
             # Fallback to static roadmap only if dynamic extraction failed
             if not resume_data.get('roadmap', []):
                 roadmap = get_roadmaps().get(mapping_field, get_roadmaps().get('General', []))
